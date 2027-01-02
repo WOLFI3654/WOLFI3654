@@ -15,7 +15,7 @@ I have a BSc in Applied Mathematics and Computer Science. I've been programming 
 
 **I work with** Java (Paper, Fabric), C++, Python, Kotlin, TypeScript, Arduino, MongoDB and Linux.
 
-🌐 [thomas-windt.me](https://thomas-windt.me) · 😄 Pronouns: any · ⚡ Fun fact: 🦈
+🌐 [thomas-windt.me](https://thomas-windt.me) · 😄 Pronouns: he/him · ⚡ Fun fact: 🦈
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WOLFI3654/WOLFI3654/output/github-snake-dark.svg">
