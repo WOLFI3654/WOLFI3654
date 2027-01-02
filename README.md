@@ -6,6 +6,7 @@ I have a BSc in Applied Mathematics and Computer Science. I've been programming 
 
 - [MINT Zukunft schaffen!](https://mintzukunftschaffen.de): a German initiative that gets young people into science and technology
 - Cobblemon Dimensions: a Minecraft server built around the Cobblemon mod
+- [Hochschulradio Aachen](https://hochschulradio-aachen.de): technical lead at the student radio station, on 99.1 MHz and online
 - [Kawo2](https://kawo2.rwth-aachen.de/en/): network administrator at a student dorm in Aachen
 
 **Open source**
